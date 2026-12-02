@@ -1156,19 +1156,27 @@ kbd {
 .clinics__card {
   position: relative;
   overflow: hidden;
-  padding: clamp(36px, 6vw, 72px);
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(220px, 0.75fr);
+  align-items: end;
+  column-gap: clamp(24px, 4vw, 56px);
+  padding: clamp(36px, 6vw, 72px) clamp(36px, 6vw, 72px) 0;
   border-radius: calc(var(--radius) + 8px);
   background:
-    radial-gradient(70% 120% at 100% 100%, rgb(242 184 95 / 0.35), transparent 60%),
+    radial-gradient(70% 120% at 100% 100%, rgb(242 184 95 / 0.3), transparent 60%),
     radial-gradient(60% 90% at 0% 0%, rgb(141 125 255 / 0.4), transparent 60%),
     linear-gradient(135deg, #2a2080, #17123f);
   border: 1px solid rgb(255 255 255 / 0.14);
+}
+.clinics__copy {
+  align-self: center;
+  padding-bottom: clamp(36px, 6vw, 72px);
 }
 .clinics__card h2 {
   max-width: 12ch;
   margin-bottom: 20px;
 }
-.clinics__card p:not(.eyebrow) {
+.clinics__copy p:not(.eyebrow) {
   max-width: 34em;
   color: var(--ink-2);
   margin-bottom: 32px;
@@ -1177,49 +1185,100 @@ kbd {
 .clinics__card .eyebrow {
   color: var(--gold-2);
 }
-.clinics__baton {
-  position: absolute;
-  right: 9%;
-  top: 34%;
-  width: min(38vw, 440px);
-  height: 6px;
-  border-radius: 6px;
-  background: linear-gradient(90deg, transparent, var(--gold-2) 30%, #fff 92%);
-  transform: rotate(-32deg);
-  transform-origin: right center;
-  box-shadow: 0 0 30px rgb(242 184 95 / 0.6);
-  opacity: 0.75;
+.clinics__art {
+  justify-self: center;
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+  margin-bottom: -48px; /* crop at the knees, like a figure rising from the card edge */
+  overflow: visible;
+  filter: drop-shadow(0 30px 40px rgb(0 0 0 / 0.35));
 }
-.clinics__baton::after {
-  content: '';
-  position: absolute;
-  right: -14px;
-  top: 50%;
-  width: 34px;
-  height: 34px;
-  translate: 0 -50%;
-  border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%, #fff, var(--gold) 55%, #8a5a1c);
-  box-shadow: 0 0 40px rgb(242 184 95 / 0.8);
+.clinics__art .dm-arm,
+.clinics__art .dm-plume {
+  transform-box: view-box;
+}
+.clinics__art .dm-arm--l {
+  transform-origin: 156px 252px;
+}
+.clinics__art .dm-arm--r {
+  transform-origin: 244px 252px;
+}
+.clinics__art .dm-plume {
+  transform-origin: 200px 98px;
 }
 @media (prefers-reduced-motion: no-preference) {
-  .clinics__baton {
-    animation: twirl 6s var(--ease) infinite;
+  .clinics__art .dm-arm--l {
+    animation: conduct-l 2.4s ease-in-out infinite;
+  }
+  .clinics__art .dm-arm--r {
+    animation: conduct-r 2.4s ease-in-out infinite;
+  }
+  .clinics__art .dm-plume {
+    animation: plume 2.4s ease-in-out infinite;
+  }
+  .clinics__art .dm-beat {
+    animation: beat 2.4s ease-in-out infinite;
   }
 }
-@keyframes twirl {
+@keyframes conduct-l {
   0%,
   100% {
-    transform: rotate(-32deg);
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-7deg);
   }
   50% {
-    transform: rotate(-22deg);
+    transform: rotate(3deg);
+  }
+  75% {
+    transform: rotate(-3deg);
+  }
+}
+@keyframes conduct-r {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(7deg);
+  }
+  50% {
+    transform: rotate(-3deg);
+  }
+  75% {
+    transform: rotate(3deg);
+  }
+}
+@keyframes plume {
+  0%,
+  100% {
+    transform: rotate(-2deg);
+  }
+  50% {
+    transform: rotate(3deg);
+  }
+}
+@keyframes beat {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  25% {
+    opacity: 1;
   }
 }
 @media (max-width: 760px) {
-  .clinics__baton {
-    top: 22%;
-    opacity: 0.4;
+  .clinics__card {
+    grid-template-columns: 1fr;
+  }
+  .clinics__copy {
+    padding-bottom: 12px;
+  }
+  .clinics__art {
+    max-width: 260px;
+    margin-bottom: -36px;
   }
 }
 
