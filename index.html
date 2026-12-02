@@ -171,161 +171,18 @@
             <a class="btn btn--gold" href="#contact" data-instrument="Drum Major">Ask about this season</a>
           </div>
 
-          <svg class="clinics__art" viewBox="0 0 400 520" role="img" aria-labelledby="dm-title">
-            <title id="dm-title">A student drum major in marching band uniform, arms raised to conduct</title>
-            <defs>
-              <radialGradient id="dm-glow" cx="50%" cy="42%" r="50%">
-                <stop offset="0" stop-color="#ffd59a" stop-opacity=".5" />
-                <stop offset=".45" stop-color="#f2b85f" stop-opacity=".16" />
-                <stop offset="1" stop-color="#f2b85f" stop-opacity="0" />
-              </radialGradient>
-              <linearGradient id="dm-gold" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="#ffe6b0" />
-                <stop offset=".5" stop-color="#f2b85f" />
-                <stop offset="1" stop-color="#b97b2a" />
-              </linearGradient>
-              <linearGradient id="dm-jacket" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stop-color="#fffaf1" />
-                <stop offset="1" stop-color="#d9ccb6" />
-              </linearGradient>
-              <linearGradient id="dm-cape" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="#a62b4f" />
-                <stop offset="1" stop-color="#4a0e25" />
-              </linearGradient>
-              <linearGradient id="dm-pants" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="#231d5c" />
-                <stop offset="1" stop-color="#110e2e" />
-              </linearGradient>
-              <linearGradient id="dm-hat" x1="0" y1="0" x2="1" y2="0">
-                <stop offset="0" stop-color="#0a0912" />
-                <stop offset=".55" stop-color="#2a2545" />
-                <stop offset="1" stop-color="#0a0912" />
-              </linearGradient>
-              <linearGradient id="dm-skin" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="#e2b08b" />
-                <stop offset="1" stop-color="#bf8763" />
-              </linearGradient>
-              <linearGradient id="dm-plume" x1="0" y1="1" x2="0" y2="0">
-                <stop offset="0" stop-color="#f2b85f" />
-                <stop offset=".35" stop-color="#fff6e6" />
-                <stop offset="1" stop-color="#ffffff" />
-              </linearGradient>
-            </defs>
-
-            <circle cx="200" cy="220" r="215" fill="url(#dm-glow)" />
-
-            <!-- conducting beat pattern + sparkles -->
-            <g class="dm-beat">
-              <g fill="none" stroke="#ffd59a" stroke-linecap="round" stroke-width="2.5" stroke-dasharray="1 9">
-                <path d="M50 172 C 38 122, 60 74, 108 56" />
-                <path d="M354 198 C 370 150, 358 102, 316 80" />
-              </g>
-              <g fill="#ffe6b0">
-                <path transform="translate(64 98)" d="M0 -9 L2 -2 L9 0 L2 2 L0 9 L-2 2 L-9 0 L-2 -2 Z" />
-                <path transform="translate(342 122) scale(.8)" d="M0 -9 L2 -2 L9 0 L2 2 L0 9 L-2 2 L-9 0 L-2 -2 Z" />
-                <path transform="translate(132 40) scale(.6)" d="M0 -9 L2 -2 L9 0 L2 2 L0 9 L-2 2 L-9 0 L-2 -2 Z" />
-              </g>
-              <g fill="#f2b85f" stroke="#f2b85f" opacity=".75">
-                <ellipse cx="336" cy="62" rx="7" ry="5" transform="rotate(-20 336 62)" />
-                <path d="M342 60 V34 q9 7 11 16" fill="none" stroke-width="3" stroke-linecap="round" />
-                <ellipse cx="44" cy="250" rx="6" ry="4.5" transform="rotate(-20 44 250)" />
-                <path d="M49 248 V226" fill="none" stroke-width="2.5" stroke-linecap="round" />
-              </g>
-            </g>
-
-            <!-- cape -->
-            <path d="M152 244 C 124 300, 108 420, 92 540 L 308 540 C 292 420, 276 300, 248 244 Z" fill="url(#dm-cape)" />
-
-            <!-- trousers -->
-            <path d="M150 436 L199 436 L196 540 L146 540 Z" fill="url(#dm-pants)" />
-            <path d="M201 436 L250 436 L254 540 L204 540 Z" fill="url(#dm-pants)" />
-            <path d="M151 440 L147 540 M249 440 L253 540" stroke="#e9ac52" stroke-width="5" />
-
-            <!-- jacket -->
-            <path
-              d="M150 244 Q200 230 250 244 L262 318 Q260 382 254 438 L200 452 L146 438 Q140 382 138 318 Z"
-              fill="url(#dm-jacket)"
-              stroke="#c4b59b"
-              stroke-width="1.5"
+          <figure class="clinics__photo">
+            <img
+              src="/src/assets/drum-major-1536.webp"
+              srcset="/src/assets/drum-major-900.webp 900w, /src/assets/drum-major-1536.webp 1536w"
+              sizes="(max-width: 760px) 92vw, 52vw"
+              width="1536"
+              height="1024"
+              alt="A student drum major in a green and cream uniform and plumed hat conducts a marching band on a football field"
+              loading="lazy"
+              decoding="async"
             />
-            <path d="M200 248 V450" stroke="#e9ac52" stroke-width="3" />
-            <g fill="url(#dm-gold)">
-              <circle cx="184" cy="272" r="4.5" /><circle cx="216" cy="272" r="4.5" />
-              <circle cx="184" cy="302" r="4.5" /><circle cx="216" cy="302" r="4.5" />
-              <circle cx="184" cy="332" r="4.5" /><circle cx="216" cy="332" r="4.5" />
-              <circle cx="184" cy="362" r="4.5" /><circle cx="216" cy="362" r="4.5" />
-            </g>
-            <!-- sash -->
-            <path
-              d="M150 252 L170 242 L262 392 L244 404 Z"
-              fill="url(#dm-cape)"
-              stroke="#f2b85f"
-              stroke-width="2.5"
-              stroke-linejoin="round"
-            />
-            <!-- belt -->
-            <path d="M142 398 Q200 408 258 398 L257 414 Q200 424 143 414 Z" fill="url(#dm-gold)" />
-            <rect x="188" y="401" width="24" height="18" rx="3" fill="#fff1d2" stroke="#b97b2a" stroke-width="2" />
-            <!-- braided cords -->
-            <g fill="none" stroke="#f2b85f" stroke-width="3" stroke-linecap="round">
-              <path d="M244 256 Q238 298 212 300" />
-              <path d="M247 262 Q244 318 214 318" />
-              <path d="M212 300 Q205 309 214 318" />
-            </g>
-
-            <!-- neck + collar -->
-            <rect x="189" y="198" width="22" height="30" fill="#c58d68" />
-            <path d="M180 220 L220 220 L224 244 Q200 254 176 244 Z" fill="url(#dm-gold)" />
-
-            <!-- arms (sleeve outline, sleeve, gold cuff, glove, thumb) -->
-            <g class="dm-arm dm-arm--l">
-              <path d="M156 252 L112 196 L99 138" fill="none" stroke="#c9bba2" stroke-width="33" stroke-linecap="round" stroke-linejoin="round" />
-              <path d="M156 252 L112 196 L99 138" fill="none" stroke="#f7f1e6" stroke-width="29" stroke-linecap="round" stroke-linejoin="round" />
-              <path d="M102.1 151.7 L99 138" stroke="#eab15a" stroke-width="31" />
-              <ellipse cx="95" cy="118" rx="14" ry="18" transform="rotate(-13 95 118)" fill="#fff" stroke="#d8d0c2" stroke-width="2" />
-              <ellipse cx="108" cy="125" rx="5" ry="10" transform="rotate(28 108 125)" fill="#fff" stroke="#d8d0c2" stroke-width="2" />
-            </g>
-            <g class="dm-arm dm-arm--r">
-              <path d="M244 252 L296 222 L313 164" fill="none" stroke="#c9bba2" stroke-width="33" stroke-linecap="round" stroke-linejoin="round" />
-              <path d="M244 252 L296 222 L313 164" fill="none" stroke="#f7f1e6" stroke-width="29" stroke-linecap="round" stroke-linejoin="round" />
-              <path d="M309.1 177.4 L313 164" stroke="#eab15a" stroke-width="31" />
-              <ellipse cx="318" cy="146" rx="14" ry="18" transform="rotate(16 318 146)" fill="#fff" stroke="#d8d0c2" stroke-width="2" />
-              <ellipse cx="305" cy="152" rx="5" ry="10" transform="rotate(-28 305 152)" fill="#fff" stroke="#d8d0c2" stroke-width="2" />
-            </g>
-
-            <!-- epaulettes with fringe -->
-            <g stroke="#e9ac52" stroke-width="2.5" stroke-linecap="round">
-              <path d="M140 250 L138 264 M146 253 L145 267 M152 255 L152 269 M158 255 L159 268 M164 253 L166 265" />
-              <path d="M260 250 L262 264 M254 253 L255 267 M248 255 L248 269 M242 255 L241 268 M236 253 L234 265" />
-            </g>
-            <g fill="url(#dm-gold)">
-              <ellipse cx="156" cy="246" rx="20" ry="9" transform="rotate(-20 156 246)" />
-              <ellipse cx="244" cy="246" rx="20" ry="9" transform="rotate(20 244 246)" />
-            </g>
-
-            <!-- head -->
-            <ellipse cx="176" cy="186" rx="5" ry="8" fill="#c58d68" />
-            <ellipse cx="224" cy="186" rx="5" ry="8" fill="#c58d68" />
-            <ellipse cx="200" cy="182" rx="24" ry="29" fill="url(#dm-skin)" />
-            <ellipse cx="200" cy="162" rx="23" ry="7" fill="#000" opacity=".22" />
-            <path d="M177 190 Q200 224 223 190" fill="none" stroke="#f2b85f" stroke-width="2.5" />
-
-            <!-- shako with plume -->
-            <g class="dm-plume">
-              <path d="M200 98 C 182 72, 186 40, 205 12 C 216 42, 220 70, 200 98 Z" fill="url(#dm-plume)" />
-              <path d="M200 94 C 198 70, 200 44, 205 18" fill="none" stroke="#e9c98f" stroke-width="1.5" opacity=".8" />
-            </g>
-            <path d="M170 94 L230 94 L234 156 L166 156 Z" fill="url(#dm-hat)" />
-            <ellipse cx="200" cy="94" rx="30" ry="5" fill="#2c2846" stroke="#f2b85f" stroke-width="2" />
-            <path d="M167 140 L233 140 L234 150 L166 150 Z" fill="url(#dm-gold)" />
-            <circle cx="200" cy="117" r="11" fill="url(#dm-gold)" />
-            <path
-              transform="translate(200 117)"
-              d="M0 -6 L1.41 -1.94 L5.71 -1.85 L2.28 0.74 L3.53 4.85 L0 2.4 L-3.53 4.85 L-2.28 0.74 L-5.71 -1.85 L-1.41 -1.94 Z"
-              fill="#7a4b14"
-            />
-            <path d="M163 152 Q200 172 237 152 L239 158 Q200 182 161 158 Z" fill="#07060c" stroke="#3a3550" stroke-width="1" />
-          </svg>
+          </figure>
         </div>
       </section>
 

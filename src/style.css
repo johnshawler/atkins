@@ -1157,10 +1157,9 @@ kbd {
   position: relative;
   overflow: hidden;
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(220px, 0.75fr);
-  align-items: end;
-  column-gap: clamp(24px, 4vw, 56px);
-  padding: clamp(36px, 6vw, 72px) clamp(36px, 6vw, 72px) 0;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: 12px;
+  padding: 12px;
   border-radius: calc(var(--radius) + 8px);
   background:
     radial-gradient(70% 120% at 100% 100%, rgb(242 184 95 / 0.3), transparent 60%),
@@ -1170,7 +1169,7 @@ kbd {
 }
 .clinics__copy {
   align-self: center;
-  padding-bottom: clamp(36px, 6vw, 72px);
+  padding: clamp(24px, 5vw, 60px);
 }
 .clinics__card h2 {
   max-width: 12ch;
@@ -1185,88 +1184,35 @@ kbd {
 .clinics__card .eyebrow {
   color: var(--gold-2);
 }
-.clinics__art {
-  justify-self: center;
+.clinics__photo {
+  position: relative;
+  margin: 0;
+  min-height: 420px;
+  border-radius: calc(var(--radius) - 2px);
+  overflow: hidden;
+  background: #17123f;
+}
+.clinics__photo img {
+  position: absolute;
+  inset: 0;
   width: 100%;
-  max-width: 360px;
-  height: auto;
-  margin-bottom: -48px; /* crop at the knees, like a figure rising from the card edge */
-  overflow: visible;
-  filter: drop-shadow(0 30px 40px rgb(0 0 0 / 0.35));
+  height: 100%;
+  object-fit: cover;
+  object-position: 22% 40%;
+  transition: transform 1.4s var(--ease);
 }
-.clinics__art .dm-arm,
-.clinics__art .dm-plume {
-  transform-box: view-box;
+.clinics__photo::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.1);
+  background: linear-gradient(0deg, rgb(11 10 26 / 0.35), transparent 35%);
+  pointer-events: none;
 }
-.clinics__art .dm-arm--l {
-  transform-origin: 156px 252px;
-}
-.clinics__art .dm-arm--r {
-  transform-origin: 244px 252px;
-}
-.clinics__art .dm-plume {
-  transform-origin: 200px 98px;
-}
-@media (prefers-reduced-motion: no-preference) {
-  .clinics__art .dm-arm--l {
-    animation: conduct-l 2.4s ease-in-out infinite;
-  }
-  .clinics__art .dm-arm--r {
-    animation: conduct-r 2.4s ease-in-out infinite;
-  }
-  .clinics__art .dm-plume {
-    animation: plume 2.4s ease-in-out infinite;
-  }
-  .clinics__art .dm-beat {
-    animation: beat 2.4s ease-in-out infinite;
-  }
-}
-@keyframes conduct-l {
-  0%,
-  100% {
-    transform: rotate(0deg);
-  }
-  25% {
-    transform: rotate(-7deg);
-  }
-  50% {
-    transform: rotate(3deg);
-  }
-  75% {
-    transform: rotate(-3deg);
-  }
-}
-@keyframes conduct-r {
-  0%,
-  100% {
-    transform: rotate(0deg);
-  }
-  25% {
-    transform: rotate(7deg);
-  }
-  50% {
-    transform: rotate(-3deg);
-  }
-  75% {
-    transform: rotate(3deg);
-  }
-}
-@keyframes plume {
-  0%,
-  100% {
-    transform: rotate(-2deg);
-  }
-  50% {
-    transform: rotate(3deg);
-  }
-}
-@keyframes beat {
-  0%,
-  100% {
-    opacity: 0.55;
-  }
-  25% {
-    opacity: 1;
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .clinics__card:hover .clinics__photo img {
+    transform: scale(1.03);
   }
 }
 @media (max-width: 760px) {
@@ -1274,11 +1220,14 @@ kbd {
     grid-template-columns: 1fr;
   }
   .clinics__copy {
-    padding-bottom: 12px;
+    padding: 24px 16px 8px;
   }
-  .clinics__art {
-    max-width: 260px;
-    margin-bottom: -36px;
+  .clinics__photo {
+    min-height: 0;
+    aspect-ratio: 4 / 3;
+  }
+  .clinics__photo img {
+    object-position: 16% 35%;
   }
 }
 
