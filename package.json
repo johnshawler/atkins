@@ -1,0 +1,20 @@
+{
+  "name": "atkins-music-studios",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Atkins Music Studios website: three.js (WebGPU) + Vite",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.3.0",
+    "@fontsource-variable/inter": "^5.3.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.1"
+  }
+}
