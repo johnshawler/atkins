@@ -2,6 +2,9 @@
 
 A one-page site built with **three.js r187 (WebGPU renderer, automatic WebGL 2 fallback)** and **Vite 8**.
 
+**Live:** https://johnshawler.github.io/atkins/. Every push to `main` redeploys it through
+`.github/workflows/deploy.yml` (GitHub Actions → GitHub Pages).
+
 ## Run it
 
 ```bash

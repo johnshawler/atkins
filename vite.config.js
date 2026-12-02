@@ -27,6 +27,8 @@ const staticContent = () => ({
 });
 
 export default defineConfig({
+  // GitHub Pages serves this repo at /atkins/; the deploy workflow sets BASE_PATH.
+  base: process.env.BASE_PATH || '/',
   plugins: [staticContent()],
   build: {
     target: 'es2022',
